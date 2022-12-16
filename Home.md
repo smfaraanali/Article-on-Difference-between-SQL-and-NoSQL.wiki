@@ -33,6 +33,8 @@ Relational Database examples are MySQL, PostgreSQL, Oracle, MS-SQL Server etc.
 Non-Relational Database examples are MongoDB, GraphQL, HBase, Neo4j, Cassandra etc
 
 Thank you regards S M Faraan ALi.
+
+Getting Idea from https://www.geeksforgeeks.org/difference-between-sql-and-nosql/
    
 
 
